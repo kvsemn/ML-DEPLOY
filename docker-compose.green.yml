@@ -1,0 +1,12 @@
+services:
+  ml-green:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        MODEL_VERSION: v1.1.0
+    container_name: ml-green
+    environment:
+      MODEL_VERSION: v1.1.0
+    ports:
+      - "8082:8080"

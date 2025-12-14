@@ -1,0 +1,12 @@
+services:
+  ml-blue:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        MODEL_VERSION: v1.0.0
+    container_name: ml-blue
+    environment:
+      MODEL_VERSION: v1.0.0
+    ports:
+      - "8081:8080"
